@@ -1,4 +1,5 @@
 ### ⌨️ [Portfólio](https://simonntech.github.io/portfolio/)
+### 🦾 [Treino Monstro](https://simonntech.github.io/treinoMonstro/)
 ### 📰 [Blog de Notícias Tech](https://simonntechnews.rf.gd)
 ### 👾 [RPG System](https://simonntech.github.io/rpg-system/)
 
